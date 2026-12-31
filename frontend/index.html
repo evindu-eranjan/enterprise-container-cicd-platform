@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enterprise IT Support</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Enterprise IT Support</h1>
+    <p>Ticket Management Dashboard</p>
+</header>
+
+<main>
+    <section class="stats">
+        <article>
+            <span>Total Tickets</span>
+            <h2 id="total">0</h2>
+        </article>
+        <article>
+            <span>Open</span>
+            <h2 id="open">0</h2>
+        </article>
+        <article>
+            <span>In Progress</span>
+            <h2 id="progress">0</h2>
+        </article>
+        <article>
+            <span>Resolved</span>
+            <h2 id="resolved">0</h2>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h2 id="form-heading">Create Support Ticket</h2>
+
+        <form id="ticket-form">
+            <label for="title">Issue Title</label>
+            <input id="title" required minlength="3" maxlength="150">
+
+            <label for="description">Description</label>
+            <textarea id="description" required minlength="3"
+                      maxlength="2000"></textarea>
+
+            <label for="department">Department</label>
+            <input id="department" required maxlength="100">
+
+            <label for="priority">Priority</label>
+            <select id="priority">
+                <option>Low</option>
+                <option selected>Medium</option>
+                <option>High</option>
+                <option>Critical</option>
+            </select>
+
+            <label for="status">Status</label>
+            <select id="status">
+                <option>Open</option>
+                <option>In Progress</option>
+                <option>Resolved</option>
+                <option>Closed</option>
+            </select>
+
+            <label for="assigned_to">Assigned To</label>
+            <input id="assigned_to" value="Unassigned"
+                   maxlength="100">
+
+            <button type="submit" id="submit-btn">Create Ticket</button>
+            <button type="button" id="cancel-btn" hidden>Cancel Edit</button>
+        </form>
+
+        <p id="message" role="status"></p>
+    </section>
+
+    <section class="panel">
+        <h2>Support Tickets</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Department</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th>Assigned To</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="ticket-list"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
