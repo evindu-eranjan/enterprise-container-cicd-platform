@@ -103,13 +103,6 @@ User Browser
 
 Asia Pacific (Singapore) — ap-southeast-1
 
-## Application URL
-
-https://support.evindu.site
-
-The application was deployed for demonstration purposes.
-Availability depends on the AWS lab resources being active.
-
 ## Project Limitations
 
 This is a production-style learning project.
