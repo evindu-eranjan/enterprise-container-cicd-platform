@@ -1,0 +1,13 @@
+Generate an AWS CodeBuild buildspec using version 0.2 and Bash.
+Source repository: GitHub
+AWS Region: ap-southeast-1
+Backend Dockerfile: backend/Dockerfile
+Frontend Dockerfile: frontend/Dockerfile
+ECR repositories: enterprise-support-backend and enterprise-support-frontend
+Run Pytest before pushing images.
+Generate unique immutable image tags.
+Authenticate using the CodeBuild IAM service role.
+Generate imagedefinitions.json for ECS standard deployment.
+Stop the build if tests fail.
+Do not hardcode AWS credentials.
+Explain every command.
